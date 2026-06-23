@@ -1,0 +1,6 @@
+{
+  "name": "Enginefisher",
+  "description": "Premium, trustworthy corporate website for Enginefisher 2-wheeler automotive spare parts company, showcasing genuine products, regional hubs, and secure partnership lead inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
